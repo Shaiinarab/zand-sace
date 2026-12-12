@@ -1,4 +1,4 @@
-# CE English — English for Computer Engineering
+# CE English: English for Computer Engineering
 
 **مرجع اجرایی:** [مخزن CE English](https://github.com/Shaiinarab/sace-course-technical-english) · [وب‌سایت آموزشی](https://shaiinarab.github.io/sace-course-technical-english/)
 

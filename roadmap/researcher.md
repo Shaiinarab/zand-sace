@@ -1,4 +1,4 @@
-# Researcher — مسیر مهارت‌های پژوهش
+# Researcher: مسیر مهارت‌های پژوهش
 
 - **مسیر:** پژوهش آکادمیک و مقاله‌نویسی در مهندسی کامپیوتر
 - **مخزن:** https://github.com/Shaiinarab/sace-roadmap-research

@@ -14,12 +14,16 @@ func fixtureRoot(t *testing.T, withJS bool) string {
 	t.Helper()
 	root := t.TempDir()
 	files := map[string]string{
-		"web/static/site.css":             "body{}",
-		"vendor/htmx/htmx.min.js":         "// vendored htmx (test fixture)\n",
+		"web/static/site.css":                   "body{}",
+		"vendor/htmx/htmx.min.js":               "// vendored htmx (test fixture)\n",
 		"vendor/fonts/vazirmatn-variable.woff2": "wOF2-fixture",
 		"vendor/fonts/space-mono-400.ttf":       "ttf-fixture",
 		"vendor/fonts/space-mono-700.ttf":       "ttf-fixture",
-		"00-governance/90-day-roadmap.md": "# Roadmap\n\nphase one\n",
+		"00-governance/90-day-roadmap.md":       "# Roadmap\n\nphase one\n",
+		"07-roadmap/README.md":                  "# چهار سال\n\n## سال ۱\n",
+		"07-roadmap/sideways.md":                "# مسیرهای فرعی\n\n| اصلی | فرعی |\n|---|---|\n",
+		"public/sace-emblem.webp":               "webp-fixture",
+		"public/sace-logo.webp":                 "webp-fixture",
 	}
 	if withJS {
 		files["web/static/js/app.js"] = "console.log(1)\n"
@@ -78,6 +82,8 @@ func TestExportProducesEveryRoute(t *testing.T) {
 		"robots.txt",
 		"assets/site.css",
 		"assets/app.js",
+		"sace-logo.webp",
+		"assets/sace-emblem.webp",
 		"assets/htmx.min.js",
 		"assets/fonts/vazirmatn-variable.woff2",
 		"assets/fonts/space-mono-400.ttf",

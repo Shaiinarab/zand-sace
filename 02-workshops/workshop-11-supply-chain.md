@@ -1,4 +1,4 @@
-# کارگاه ۱۱ — زنجیرهٔ تأمین نرم‌افزار: به بسته‌ای که نصب می‌کنی اعتماد نکن
+# کارگاه ۱۱: زنجیرهٔ تأمین نرم‌افزار: به بسته‌ای که نصب می‌کنی اعتماد نکن
 
 **کد:** W11 · **مدت:** ۳٫۵ ساعت · **ظرفیت:** ۸–۱۲ نفر · **تاریخ پیشنهادی:** ۲۶ آذر ۱۴۰۵ / ۱۷ دسامبر ۲۰۲۶
 **مخاطب:** دانشجوی سال ۲ به بعد که `npm install` یا `pip install` می‌زند · **پیش‌نیاز:** Git پایه
@@ -6,7 +6,7 @@
 ## چرا این کارگاه، و چرا حالا
 
 این کارگاه از یک تجربهٔ واقعی شروع می‌شود، نه از یک اسلاید. یک آینهٔ پکیج
-(proxy) در ایران وجود داشت که نسخهٔ دستکاری‌شدهٔ پکیج‌ها را سرو می‌کرد —
+(proxy) در ایران وجود داشت که نسخهٔ دستکاری‌شدهٔ پکیج‌ها را سرو می‌کرد -
 تا جایی که `go` با خطای `SECURITY ERROR` جلوی بیلد را گرفت. کسی که آن روز
 بیلدش را «فیکس» کرد و checksum را دور زد، یک در پشتی نصب کرد.
 
@@ -45,13 +45,13 @@ SBOM با CycloneDX، اسکن یک پروژهٔ واقعی، پیدا کردن 
 | ریسک | جایگزین |
 |---|---|
 | دسترسی به registry برای تمرین | یک پروژهٔ از قبل نصب‌شده روی دیسک |
-| ابزار سنگین SBOM | خواندن دستی `package-lock.json` — هدف فهم است، نه ابزار |
+| ابزار سنگین SBOM | خواندن دستی `package-lock.json`؛ هدف فهم است، نه ابزار |
 | بحث سیاسی دربارهٔ آینه‌ها | چارچوب فنی: checksum، امضا، منبع. نام بردن از سرویس لازم نیست |
 
 ## منابع اولیه
 
-- SLSA — <https://slsa.dev/spec>
-- Sigstore docs — <https://docs.sigstore.dev/>
-- npm provenance — <https://docs.npmjs.com/generating-provenance-statements>
-- OpenSSF Scorecard — <https://github.com/ossf/scorecard>
-- CycloneDX — <https://cyclonedx.org/specification/overview/>
+- SLSA؛ <https://slsa.dev/spec>
+- Sigstore docs؛ <https://docs.sigstore.dev/>
+- npm provenance؛ <https://docs.npmjs.com/generating-provenance-statements>
+- OpenSSF Scorecard؛ <https://github.com/ossf/scorecard>
+- CycloneDX؛ <https://cyclonedx.org/specification/overview/>

@@ -1,4 +1,4 @@
-# SACE — Scientific Association of Computer Engineering
+# SACE: Scientific Association of Computer Engineering
 
 ![نشان رسمی SACE](public/sace-emblem.webp)
 
@@ -41,13 +41,13 @@ TechnoFan به‌عنوان ظرفیت نشریه/انتشار علمی دانش
 
 ## معماری
 
-- **Go:** مولد سایت استاتیک، خواندن محتوای Markdown، تولید صفحات و API جست‌وجوی Vercel.
+- **Go:** مولد سایت استاتیک، خواندن محتوای Markdown، تولید صفحات و API جست‌وجوی htmx.
 - **htmx 4:** تعامل تدریجی و دریافت نتایج جست‌وجو از endpoint.
 - **TypeScript:** بهبودهای سمت مرورگر.
 - **GitHub Pages:** میزبانی رایگان خروجی استاتیک در `dist/`.
-- **Vercel:** انتشار خروجی استاتیک به‌همراه Go Function برای جست‌وجوی سروری.
+- **میزبانی:** GitHub Pages تنها مقصد انتشار است. `vercel.json` بازمانده نسخه قبلی است و در مسیر انتشار استفاده نمی‌شود.
 
-محتوای اصلی فقط یک‌بار در فایل‌های Markdown نگه‌داری می‌شود. `cmd/export` همان محتوا را برای GitHub Pages و Vercel به HTML تبدیل می‌کند. کادر جست‌وجو در `/` و `/programs/` یک ورودی دارد و دو حالت را پوشش می‌دهد: htmx همان کادر را به `<base>/api/search` وصل می‌کند؛ اگر میزبان آن مسیر را نداشته باشد (GitHub Pages یا `python3 -m http.server`)، نخستین درخواست ناموفق باعث می‌شود TypeScript به فیلتر کارت‌ها در همان صفحه برگردد. پس جست‌وجو در هر دو حالت کار می‌کند و htmx فقط وقتی معنای کامل دارد که `cmd/serve` یا یک Function در دسترس باشد.
+محتوای اصلی فقط یک‌بار در فایل‌های Markdown نگه‌داری می‌شود. `cmd/export` همان محتوا را برای GitHub Pages به HTML تبدیل می‌کند. کادر جست‌وجو در `/` و `/programs/` یک ورودی دارد و دو حالت را پوشش می‌دهد: htmx همان کادر را به `<base>/api/search` وصل می‌کند؛ اگر میزبان آن مسیر را نداشته باشد (GitHub Pages یا `python3 -m http.server`)، نخستین درخواست ناموفق باعث می‌شود TypeScript به فیلتر کارت‌ها در همان صفحه برگردد. پس جست‌وجو در هر دو حالت کار می‌کند و htmx فقط وقتی معنای کامل دارد که `cmd/serve` یا یک Function در دسترس باشد.
 
 ### تصمیم پشته (۲۰۲۶-۱۲-۰۹)
 
@@ -56,10 +56,10 @@ TechnoFan به‌عنوان ظرفیت نشریه/انتشار علمی دانش
 
 | نیاز | پاسخ در Go |
 |---|---|
-| میزبانی رایگان `github.io` | `cmd/export` یک سایت کاملاً استاتیک می‌سازد (۶۹ صفحه، آگاه به `base-path`) |
+| میزبانی رایگان `github.io` | `cmd/export` یک سایت کاملاً استاتیک می‌سازد (خروجی کامل استاتیک، آگاه به `base-path`) |
 | htmx 4 | `api/search.go` همان قطعهٔ HTML را برمی‌گرداند که htmx جای‌گذاری می‌کند |
 | backend | `cmd/serve` سایت و `/api/search` را با یک باینری اجرا می‌کند |
-| مرورگر | htmx 4 + حدود ۶۰ خط TypeScript (جست‌وجوی زنده با fallback استاتیک)؛ بدون فریم‌ورک |
+| مرورگر | htmx 4 + کمتر از ۱۰۰ خط TypeScript (جست‌وجوی زنده با fallback استاتیک)؛ بدون فریم‌ورک |
 
 درخت Next.js نسخهٔ ۲ زیر `app/` دیگر توسط هیچ دستوری ساخته نمی‌شود و صرفاً وزن مرده است.
 پاک‌سازی آن یک قدم جداگانه و برگشت‌پذیر است (انتقال به `_archive/`)، نه حذف خاموش.
@@ -91,22 +91,22 @@ python3 -m http.server 8080 --directory dist   # بدون /api/search
 
 ## مسیرهای یادگیری
 
-۱. هوش مصنوعی و خلاقیت دیجیتال — [Everyday AI](https://shaiinarab.github.io/sace-roadmap-everyday-ai/)  
-۲. سیستم‌عامل و زیرساخت — [Linux Roadmap](https://shaiinarab.github.io/sace-roadmap-linux/) و [Windows Roadmap](https://shaiinarab.github.io/sace-roadmap-windows/) (بوت و نصب سابق Bootcraft در مرحله ۱ این دو مسیر ادغام شده است)  
-۳. وب۳ و DeFi — [Web3 Roadmap](https://shaiinarab.github.io/sace-roadmap-web3/)  
+۱. هوش مصنوعی و خلاقیت دیجیتال؛ [Everyday AI](https://shaiinarab.github.io/sace-roadmap-everyday-ai/)  
+۲. سیستم‌عامل و زیرساخت؛ [Linux Roadmap](https://shaiinarab.github.io/sace-roadmap-linux/) و [Windows Roadmap](https://shaiinarab.github.io/sace-roadmap-windows/) (بوت و نصب سابق Bootcraft در مرحله ۱ این دو مسیر ادغام شده است)  
+۳. وب۳ و DeFi؛ [Web3 Roadmap](https://shaiinarab.github.io/sace-roadmap-web3/)  
 ۴. مهندسی نرم‌افزار و برنامه‌نویسی  
 ۵. بازی‌سازی و تجربه تعاملی  
 ۶. اینترنت اشیا و سیستم‌های نهفته  
 ۷. روباتیک و سامانه‌های خودمختار  
 ۸. امنیت سایبری و دفاع دیجیتال  
-۹. رقابت‌های فتح پرچم (CTF) — [CTF Roadmap](https://shaiinarab.github.io/sace-roadmap-ctf/)  
+۹. رقابت‌های فتح پرچم (CTF)؛ [CTF Roadmap](https://shaiinarab.github.io/sace-roadmap-ctf/)  
 ۱۰. شبکه و زیرساخت  
-۱۱. پژوهش آکادمیک و مقاله‌نویسی — [Researcher](https://shaiinarab.github.io/sace-roadmap-research/)  
-۱۲. انگلیسی تخصصی مهندسی کامپیوتر — [CE English](https://shaiinarab.github.io/sace-course-technical-english/)
-۱۳. مالی کمی — [Quant Roadmap](https://shaiinarab.github.io/sace-roadmap-quant/)
-۱۴. فین‌تک و استارتاپ — [FinTech Roadmap](https://shaiinarab.github.io/sace-roadmap-fintech/)  
-۱۵. پژوهش و توسعه فناوری — [RTD Roadmap](https://shaiinarab.github.io/sace-roadmap-rtd/)  
-۱۶. روان‌شناسی سایبری و UX — [Cyberpsychology Roadmap](https://shaiinarab.github.io/sace-roadmap-cyberpsychology/)
+۱۱. پژوهش آکادمیک و مقاله‌نویسی؛ [Researcher](https://shaiinarab.github.io/sace-roadmap-research/)  
+۱۲. انگلیسی تخصصی مهندسی کامپیوتر؛ [CE English](https://shaiinarab.github.io/sace-course-technical-english/)
+۱۳. مالی کمی؛ [Quant Roadmap](https://shaiinarab.github.io/sace-roadmap-quant/)
+۱۴. فین‌تک و استارتاپ؛ [FinTech Roadmap](https://shaiinarab.github.io/sace-roadmap-fintech/)  
+۱۵. پژوهش و توسعه فناوری؛ [RTD Roadmap](https://shaiinarab.github.io/sace-roadmap-rtd/)  
+۱۶. روان‌شناسی سایبری و UX؛ [Cyberpsychology Roadmap](https://shaiinarab.github.io/sace-roadmap-cyberpsychology/)
 
 پروژه‌های مستقل، مرجع اجرایی و چرخه انتشار خود را حفظ می‌کنند. پورتال مرکزی مسیر کشف و دسترسی مشترک را فراهم می‌کند. معماری شایستگی‌ها، پیش‌نیازها و پروژه‌های میان‌رشته‌ای در [معماری یادگیری مشترک](06-research/learning-architecture.md) تعریف شده است.
 
@@ -142,7 +142,7 @@ TechnoFan بستر نشر علمی دانشجویی در اکوسیستم است
 - `00-governance` تا `06-research`: محتوای مرجع Markdown.
 - `cmd/export`: تولید خروجی HTML ایستا.
 - `internal/site`: مدل مسیرها و رندر صفحات.
-- `api/search.go`: endpoint جست‌وجوی Vercel با Go.
+- `api/search.go`: endpoint جست‌وجوی htmx با Go.
 - `web/static`: CSS و TypeScript.
 - `dist`: خروجی تولیدی، خارج از Git.
 

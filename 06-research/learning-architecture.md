@@ -40,7 +40,7 @@
 | Law Specialist | حقوق فناوری، قرارداد، داده، حریم خصوصی، مالکیت فکری و حقوق مصرف‌کننده | FinTech، Web3، امنیت، پژوهش و مدیریت |
 | Accounting Specialist | حسابداری مالی/مدیریت، دفترکل، تطبیق، تسویه، کنترل و گزارش‌گری | FinTech، Quant، Web3، داده و مدیریت |
 | CTF | حل مسئله امنیتی در چالش‌های طراحی‌شده و آزمایشگاه مجاز | امنیت، شبکه، سیستم، پژوهش و نرم‌افزار |
-| RTD — Research & Technological Development | صورت‌بندی مسئله، شواهد، روش، طراحی سامانه، نمونه‌سازی، V&V و انتقال | همه مسیرها؛ پیوند پژوهش به فناوری و استفاده مسئولانه |
+| RTD؛ Research & Technological Development | صورت‌بندی مسئله، شواهد، روش، طراحی سامانه، نمونه‌سازی، V&V و انتقال | همه مسیرها؛ پیوند پژوهش به فناوری و استفاده مسئولانه |
 | CE English | خواندن مستندات، واژگان، نوشتن و ارتباط فنی | همه مسیرها؛ زبان کاری مشترک |
 | Web3 & DeFi | شبکه، قرارداد، پروتکل، اقتصاد و داده آن‌چین | Quant، FinTech، امنیت، نرم‌افزار |
 | Quantitative Finance | آمار، داده مالی، اقتصادسنجی، ریسک و اعتبارسنجی | FinTech، Web3، پژوهش و برنامه‌نویسی |
@@ -118,10 +118,10 @@
 
 ## مبنای طراحی و منابع
 
-- [Modularization for mastery learning in CS1 (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10018628/) — پیشرفت ماژولار بر اساس تسلط و خروجی عملی.
-- [Interdisciplinary engineering course development (ACM FSE, 2025)](https://dl.acm.org/doi/10.1145/3696630.3727238) — پروژه‌های میان‌رشته‌ای و ارزیابی شفاف.
-- [Designing an Interdisciplinary Projects Program for Undergraduates (2024)](https://doi.org/10.18260/1-2--47143) — تیم، منتورینگ و ارزیابی بر اساس deliverable.
-- [Competency-Based Learning: Tools, Assessments, and Recommendations](https://par.nsf.gov/servlets/purl/10186242) — تعریف شایستگی و پیشرفت بدون زمان‌بندی ثابت.
-- [TU Delft — Integrated Learning Paths](https://books.open.tudelft.nl/home/catalog/download/266/533/957?inline=1) — آموزش به‌موقع، تمرین اصیل و بازخورد مستمر.
+- [Modularization for mastery learning in CS1 (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10018628/)؛ پیشرفت ماژولار بر اساس تسلط و خروجی عملی.
+- [Interdisciplinary engineering course development (ACM FSE, 2025)](https://dl.acm.org/doi/10.1145/3696630.3727238)؛ پروژه‌های میان‌رشته‌ای و ارزیابی شفاف.
+- [Designing an Interdisciplinary Projects Program for Undergraduates (2024)](https://doi.org/10.18260/1-2--47143)؛ تیم، منتورینگ و ارزیابی بر اساس deliverable.
+- [Competency-Based Learning: Tools, Assessments, and Recommendations](https://par.nsf.gov/servlets/purl/10186242)؛ تعریف شایستگی و پیشرفت بدون زمان‌بندی ثابت.
+- [TU Delft؛ Integrated Learning Paths](https://books.open.tudelft.nl/home/catalog/download/266/533/957?inline=1)؛ آموزش به‌موقع، تمرین اصیل و بازخورد مستمر.
 
 این چارچوب یک استاندارد داخلی پیشنهادی است؛ پس از اجرا باید با داده واقعی دانشجویان و بازخورد استادان اصلاح شود.

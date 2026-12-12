@@ -1,4 +1,4 @@
-# کارگاه ۱۰ — وب مقاوم: وقتی اینترنت قطع می‌شود، سایت باید بماند
+# کارگاه ۱۰: وب مقاوم: وقتی اینترنت قطع می‌شود، سایت باید بماند
 
 **کد:** W10 · **مدت:** ۴ ساعت · **ظرفیت:** ۸–۱۲ نفر · **تاریخ پیشنهادی:** ۱۹ آذر ۱۴۰۵ / ۱۰ دسامبر ۲۰۲۶
 **مخاطب:** هر کسی که یک صفحه وب ساخته · **پیش‌نیاز:** HTML پایه
@@ -38,7 +38,7 @@ GitHub Pages، Cloudflare Pages، و یک آینهٔ محلی روی لپ‌تا
 ## چرا در سرفصل رسمی نیست
 
 درس «طراحی وب» معمولاً با فرض اینترنت پایدار و یک پشتهٔ خاص تدریس می‌شود.
-مقاومت در برابر شکست، موضوع درس نیست — موضوع بقاست.
+مقاومت در برابر شکست، موضوع درس نیست؛ موضوع بقاست.
 
 ## ریسک و جایگزین
 
@@ -50,8 +50,8 @@ GitHub Pages، Cloudflare Pages، و یک آینهٔ محلی روی لپ‌تا
 
 ## منابع اولیه
 
-- htmx 4 docs — <https://four.htmx.org/docs>
-- MDN, Service Worker API — <https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API>
-- web.dev, The Offline Cookbook — <https://web.dev/articles/offline-cookbook>
-- GitHub Pages limits — <https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits>
-- Cloudflare Pages limits — <https://developers.cloudflare.com/pages/platform/limits/>
+- htmx 4 docs؛ <https://four.htmx.org/docs>
+- MDN, Service Worker API؛ <https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API>
+- web.dev, The Offline Cookbook؛ <https://web.dev/articles/offline-cookbook>
+- GitHub Pages limits؛ <https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits>
+- Cloudflare Pages limits؛ <https://developers.cloudflare.com/pages/platform/limits/>

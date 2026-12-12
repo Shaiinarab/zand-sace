@@ -962,3 +962,112 @@ svg.eco line { stroke: var(--line); stroke-dasharray: 4 4; }
   .prose, .prose h1, .prose h2, .prose h3, .prose td, .prose th { color: #111; }
   .prose a { color: #111; border-bottom: none; }
 }
+
+/* ---------------------------------------------------------------- 2026-12-13
+   Furniture for the rewritten copy: the four-year panel, section notes, the
+   community list and the closing band. Kept at the end so the earlier theme
+   rules stay readable as a whole.
+   ------------------------------------------------------------------------ */
+
+.years {
+  align-self: center;
+  padding: 1.6rem 1.5rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--panel), var(--ink-2));
+}
+.years-title {
+  margin: 0 0 1rem;
+  font-size: .82rem;
+  letter-spacing: .04em;
+  color: var(--muted);
+}
+.years ol { margin: 0; padding: 0; list-style: none; }
+.years li {
+  display: grid;
+  grid-template-columns: 4.2rem 4.6rem 1fr;
+  gap: .7rem;
+  align-items: baseline;
+  padding: .62rem 0;
+  border-top: 1px solid var(--line-soft);
+}
+.years li:first-child { border-top: 0; }
+.years li span {
+  font-family: var(--font-mono);
+  font-size: .74rem;
+  color: var(--amber);
+}
+.years li b { font-size: .95rem; font-weight: 700; }
+.years li i { font-style: normal; font-size: .86rem; color: var(--muted); line-height: 1.65; }
+.years .text-link { display: inline-block; margin-top: 1rem; font-size: .85rem; }
+
+.section-note {
+  max-width: 62ch;
+  margin: .2rem 0 1.2rem;
+  color: var(--muted);
+  font-size: .93rem;
+  line-height: 1.8;
+}
+
+.doc-meta {
+  margin: 0 0 .35rem;
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  letter-spacing: .05em;
+  color: var(--muted-2);
+}
+
+.community-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.community-list li { border-bottom: 1px solid var(--line); }
+.community-list a {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1rem;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: .85rem .2rem;
+  text-decoration: none;
+}
+.community-list a:hover b { color: var(--amber); }
+.community-list b { font-size: .97rem; transition: color .18s ease; }
+.community-list span { color: var(--muted-2); font-size: .82rem; font-family: var(--font-mono); }
+
+.band {
+  margin: 3.2rem 0;
+  padding: 2.6rem 1.6rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(245, 184, 65, .05), transparent 70%);
+}
+.band-inner { max-width: var(--wrap); margin: 0 auto; }
+.band h2 {
+  max-width: 26ch;
+  margin: 0 0 .9rem;
+  font-size: clamp(1.35rem, 2.6vw, 1.95rem);
+  line-height: 1.45;
+  font-weight: 700;
+}
+.band p { max-width: 64ch; color: var(--muted); margin: 0 0 1.4rem; line-height: 1.9; }
+
+.loop article b {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: .74rem;
+  color: var(--amber);
+  margin-bottom: .35rem;
+}
+
+@media (max-width: 760px) {
+  .years li { grid-template-columns: 3.6rem 1fr; }
+  .years li i { grid-column: 1 / -1; }
+  .community-list a { flex-direction: column; }
+}
+
+/* Card category: Persian text needs normal tracking, so it does not inherit
+   the mono eyebrow treatment. */
+.cat {
+  margin: 0 0 .2rem;
+  font-size: .78rem;
+  color: var(--muted-2);
+  letter-spacing: 0;
+}

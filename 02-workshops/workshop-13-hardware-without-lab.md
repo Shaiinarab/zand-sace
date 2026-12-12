@@ -1,4 +1,4 @@
-# کارگاه ۱۳ — سخت‌افزار بدون آزمایشگاه
+# کارگاه ۱۳: سخت‌افزار بدون آزمایشگاه
 
 **کد:** W13 · **مدت:** ۳٫۵ ساعت · **ظرفیت:** ۸–۱۰ نفر · **تاریخ پیشنهادی:** ۱۷ دی ۱۴۰۵ / ۷ ژانویه ۲۰۲۷
 **مخاطب:** دانشجوی علاقه‌مند به سخت‌افزار و اینترنت اشیا · **پیش‌نیاز:** هیچ (C پایه کمک می‌کند)
@@ -39,7 +39,7 @@ I2C در برابر SPI در یک جمله، آدرس‌دهی، و خطای ک�
 ## چرا در سرفصل رسمی نیست
 
 درس‌های سخت‌افزار آزمایشگاه می‌خواهند و آزمایشگاه بودجه و تجهیز می‌خواهد.
-این کارگاه مسیر «بدون آزمایشگاه» را به‌عنوان یک مهارت مستقل آموزش می‌دهد —
+این کارگاه مسیر «بدون آزمایشگاه» را به‌عنوان یک مهارت مستقل آموزش می‌دهد -
 همان مهارتی که یک مهندس در شرکت کوچک هم لازم دارد.
 
 ## ریسک و جایگزین
@@ -52,7 +52,7 @@ I2C در برابر SPI در یک جمله، آدرس‌دهی، و خطای ک�
 
 ## منابع اولیه
 
-- Wokwi docs — <https://docs.wokwi.com/>
-- ESP-IDF docs — <https://docs.espressif.com/projects/esp-idf/en/stable/esp32/>
-- MicroPython docs — <https://docs.micropython.org/>
-- PlatformIO docs — <https://docs.platformio.org/>
+- Wokwi docs؛ <https://docs.wokwi.com/>
+- ESP-IDF docs؛ <https://docs.espressif.com/projects/esp-idf/en/stable/esp32/>
+- MicroPython docs؛ <https://docs.micropython.org/>
+- PlatformIO docs؛ <https://docs.platformio.org/>

@@ -1,4 +1,4 @@
-# کارگاه ۱۲ — دادهٔ شهر و محیط: از سنسور تا جملهٔ قابل دفاع
+# کارگاه ۱۲: دادهٔ شهر و محیط: از سنسور تا جملهٔ قابل دفاع
 
 **کد:** W12 · **مدت:** ۴ ساعت · **ظرفیت:** ۱۰–۱۶ نفر (بین‌رشته‌ای) · **تاریخ پیشنهادی:** ۱۰ دی ۱۴۰۵ / ۳۱ دسامبر ۲۰۲۶
 **مخاطب:** مهندسی، علوم انسانی، مدیریت، معماری · **پیش‌نیاز:** توانایی کار با فایل CSV
@@ -51,7 +51,7 @@
 
 ## منابع اولیه
 
-- OpenAQ API — <https://docs.openaq.org/>
-- World Bank Open Data — <https://data.worldbank.org/>
-- Our World in Data — <https://ourworldindata.org/>
-- UK ONS, style guide for data visualisation — <https://style.ons.gov.uk/category/data-visualisation/>
+- OpenAQ API؛ <https://docs.openaq.org/>
+- World Bank Open Data؛ <https://data.worldbank.org/>
+- Our World in Data؛ <https://ourworldindata.org/>
+- UK ONS, style guide for data visualisation؛ <https://style.ons.gov.uk/category/data-visualisation/>

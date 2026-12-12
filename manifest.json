@@ -20,7 +20,7 @@
     ],
     "stack": "go"
   },
-  "file_count_excluding_manifest": 119,
+  "file_count_excluding_manifest": 120,
   "files": [
     ".github/ISSUE_TEMPLATE/activity-proposal.md",
     ".github/ISSUE_TEMPLATE/retrospective.md",
@@ -119,6 +119,7 @@
     "go.mod",
     "go.sum",
     "internal/site/export_test.go",
+    "internal/site/pages.go",
     "internal/site/site.go",
     "internal/site/site_test.go",
     "lib/programme.ts",
