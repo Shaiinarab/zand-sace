@@ -45,7 +45,7 @@ var Paths = []Path{
 	{"WIN", "windows-roadmap", "OPERATING SYSTEMS", "ویندوز · اکوسیستم مایکروسافت", "PowerShell، ‎.NET و Visual Studio، ‏WSL2، Group Policy و Entra ID، Azure و حسابرسی.", "از صفر؛ اکوسیستم مایکروسافت از پایه", "پروژه مستقل", "Windows Roadmap", "https://shaiinarab.github.io/sace-roadmap-windows/", true},
 }
 
-var groups = []string{"00-governance", "01-orientation", "02-workshops", "03-podcast", "04-alumni-mentoring", "05-operations", "06-research"}
+var groups = []string{"00-governance", "01-orientation", "02-workshops", "03-podcast", "04-alumni-mentoring", "05-operations", "06-research", "07-roadmap", "08-communities"}
 var md = goldmark.New(goldmark.WithExtensions(extension.GFM))
 
 func esc(s string) string { return template.HTMLEscapeString(s) }
@@ -247,10 +247,14 @@ func Export(root, out, base, siteURL string) error {
 	docsBody := fmt.Sprintf(`<section class="page-hero"><p class="eyebrow mono">KNOWLEDGE BASE / DOCUMENTS</p><h1>کتابخانه <em>اسناد</em></h1><p class="hero-lead">منشور، نقشه راه، طرح کارگاه‌ها، عملیات، پژوهش و مستندات اجرایی. هر سند از فایل اصلی مخزن تولید می‌شود.</p></section><section class="section">%s</section>`, docsCards)
 	if err := write(out,"docs/index.html",shell(base,"کتابخانه اسناد","کتابخانه اسناد SACE",docsBody)); err != nil { return err }
 
-	roadmapPath := filepath.Join(root,"00-governance","90-day-roadmap.md")
-	roadmap, err := os.ReadFile(roadmapPath); if err != nil { return err }
-	roadmapBody := fmt.Sprintf(`<section class="doc-hero"><p class="eyebrow mono">OPERATIONS / ROADMAP</p><h1>نقشه راه <em>مرحله‌ای</em></h1><p class="hero-lead">این نقشه پیشنهادی و نسبی است؛ زمان‌بندی با امتحانات، مسئولیت‌ها و مجوزها تنظیم می‌شود.</p></section><article class="prose">%s</article>`, markdown(string(roadmap)))
-	if err := write(out,"roadmap/index.html",shell(base,"نقشه راه","نقشه راه مرحله‌ای انجمن",roadmapBody)); err != nil { return err }
+	// /roadmap/ is the four-year spine first (primary), sideways second
+	// (secondary layer), and the 90-day operations plan last. Reading the spine
+	// from Markdown keeps one source of truth with 07-roadmap/README.md.
+	spine, err := os.ReadFile(filepath.Join(root, "07-roadmap", "README.md")); if err != nil { return err }
+	sideways, err := os.ReadFile(filepath.Join(root, "07-roadmap", "sideways.md")); if err != nil { return err }
+	roadmap, err := os.ReadFile(filepath.Join(root, "00-governance", "90-day-roadmap.md")); if err != nil { return err }
+	roadmapBody := fmt.Sprintf(`<section class="doc-hero"><p class="eyebrow mono">ROADMAP / FOUR YEARS</p><h1>نقشهٔ <em>چهارساله</em></h1><p class="hero-lead">مسیر اصلی چهار سال است: هر سال یک تعهد و یک خروجی قابل نمایش. مسیرهای فرعی، لایهٔ دوم و اختیاری همین نقشه‌اند — حداکثر یکی در هر سال.</p></section><article class="prose">%s</article><section class="section"><div class="section-head"><div><p class="eyebrow mono">SECONDARY LAYER / SIDEWAYS</p><h2>مسیرهای فرعی</h2></div></div><article class="prose">%s</article></section><section class="section"><div class="section-head"><div><p class="eyebrow mono">OPERATIONS / 90 DAYS</p><h2>نقشهٔ مرحله‌ای عملیات</h2></div></div><article class="prose">%s</article></section>`, markdown(string(spine)), markdown(string(sideways)), markdown(string(roadmap)))
+	if err := write(out,"roadmap/index.html",shell(base,"نقشه راه","نقشهٔ چهارساله و مسیرهای فرعی",roadmapBody)); err != nil { return err }
 
 
 	// /workshops/ — vote-ready catalogue: paths x workshops x proposed events.

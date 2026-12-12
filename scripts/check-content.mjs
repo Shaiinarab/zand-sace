@@ -15,6 +15,8 @@ const groups = [
   "04-alumni-mentoring",
   "05-operations",
   "06-research",
+  "07-roadmap",
+  "08-communities",
 ];
 // `vendor/` and `dist/` are build inputs/outputs, not authored content: counting
 // them made the manifest check fail the moment anyone ran `go mod vendor` or an
@@ -104,6 +106,29 @@ if (listedFiles.length !== actualFiles.length || missingFromManifest.length || m
   for (const file of missingFromRepository) failures.push(`manifest entry missing from repository: ${file}`);
 }
 if (new Set(listedFiles).size !== listedFiles.length) failures.push("manifest contains duplicate file paths");
+
+// learning_paths semantics (added 2026-12-12): the count is hub `path-*.md`
+// syllabi PLUS independent projects that have no hub syllabus (they are still
+// learning paths, just hosted standalone). History: at 6d7c104 it went 22->24
+// when path-ai.md and path-cloud.md were added (12->14 syllabi), which is how
+// the old "24 vs 14 files" confusion arose. Assert the breakdown so the field
+// can never silently drift from both lists again.
+{
+  const syllabi = listedFiles.filter((f) => /^02-workshops\/path-[^/]+\.md$/.test(f)).length;
+  const independent = Array.isArray(manifest.independent_projects) ? manifest.independent_projects.length : 0;
+  const overlapSlugs = ["sace-course-technical-english", "sace-roadmap-ctf", "sace-roadmap-networking"];
+  const overlapped = overlapSlugs.filter((slug) =>
+    (manifest.independent_projects ?? []).some((u) => String(u).endsWith(`/${slug}`))
+  ).length;
+  const expectedBreakdown = { hub_syllabi: syllabi, independent_only: independent - overlapped };
+  const declared = manifest.learning_paths_breakdown;
+  if (!declared || declared.hub_syllabi !== syllabi || declared.independent_only !== independent - overlapped) {
+    failures.push(`learning_paths_breakdown mismatch: declared ${JSON.stringify(declared ?? null)}; computed ${JSON.stringify(expectedBreakdown)}`);
+  }
+  if (manifest.learning_paths !== syllabi + (independent - overlapped)) {
+    failures.push(`learning_paths is ${manifest.learning_paths}; expected ${syllabi} + ${independent - overlapped} = ${syllabi + (independent - overlapped)}`);
+  }
+}
 
 // 5. Authored inputs that must never disappear with a refactor.
 const requiredFiles = [

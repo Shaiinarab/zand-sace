@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "created": "2026-11-16",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "status": "draft-independent-not-institutionally-approved",
   "site": {
     "name": "SACE Hub",
@@ -20,7 +20,7 @@
     ],
     "stack": "go"
   },
-  "file_count_excluding_manifest": 111,
+  "file_count_excluding_manifest": 119,
   "files": [
     ".github/ISSUE_TEMPLATE/activity-proposal.md",
     ".github/ISSUE_TEMPLATE/retrospective.md",
@@ -36,12 +36,12 @@
     "02-workshops/README.md",
     "02-workshops/curriculum.md",
     "02-workshops/gatherings.md",
+    "02-workshops/path-ai.md",
     "02-workshops/path-bioinformatics.md",
     "02-workshops/path-biomedical.md",
-    "02-workshops/path-ai.md",
     "02-workshops/path-ce-english.md",
-    "02-workshops/path-ctf.md",
     "02-workshops/path-cloud.md",
+    "02-workshops/path-ctf.md",
     "02-workshops/path-cybersecurity.md",
     "02-workshops/path-electronics.md",
     "02-workshops/path-game-development.md",
@@ -74,6 +74,14 @@
     "06-research/source-ledger.md",
     "06-research/technofan.md",
     "06-research/university-pitch-pack.md",
+    "07-roadmap/README.md",
+    "07-roadmap/sideways.md",
+    "08-communities/README.md",
+    "08-communities/ai-agents.md",
+    "08-communities/iot-robotics.md",
+    "08-communities/networking-security.md",
+    "08-communities/research-technology.md",
+    "08-communities/startup-fintech.md",
     "CODE_OF_CONDUCT.md",
     "CONTRIBUTING.md",
     "LICENSE-NOTICE.md",
@@ -145,6 +153,11 @@
     ]
   },
   "learning_paths": 24,
+  "learning_paths_breakdown": {
+    "hub_syllabi": 14,
+    "independent_only": 10,
+    "note": "learning_paths = hub path-*.md syllabi (14) + independent_projects without a hub syllabus (10 of 13; CE English, CTF and Networking have both). Enforced by scripts/check-content.mjs."
+  },
   "independent_projects": [
     "https://github.com/Shaiinarab/sace-roadmap-everyday-ai",
     "https://github.com/Shaiinarab/sace-roadmap-web3",
@@ -185,5 +198,47 @@
       "status": "proposed-integration-current-editorial-status-unverified"
     }
   ],
-  "local_v2_note": "Stack decided 2026-12-09: Go owns the site (cmd/export + internal/site) and the htmx search endpoint (api/search.go). The Next.js v2 tree under app/ is no longer built by any command and is a candidate for archiving to _archive/."
+  "local_v2_note": "Stack decided 2026-12-09: Go owns the site (cmd/export + internal/site) and the htmx search endpoint (api/search.go). The Next.js v2 tree under app/ is no longer built by any command and is a candidate for archiving to _archive/.",
+  "communities": [
+    {
+      "id": "startup-fintech",
+      "title": "استارتاپ و فین‌تک",
+      "doc": "08-communities/startup-fintech.md",
+      "primary": "https://www.startupschool.org/",
+      "second": "https://stripe.com/atlas"
+    },
+    {
+      "id": "networking-security",
+      "title": "شبکه و امنیت",
+      "doc": "08-communities/networking-security.md",
+      "primary": "https://owasp.org/",
+      "second": "https://portswigger.net/web-security"
+    },
+    {
+      "id": "ai-agents",
+      "title": "هوش مصنوعی و عامل‌ها",
+      "doc": "08-communities/ai-agents.md",
+      "primary": "https://huggingface.co/",
+      "second": "https://mlops.community/"
+    },
+    {
+      "id": "research-technology",
+      "title": "پژوهش و فناوری",
+      "doc": "08-communities/research-technology.md",
+      "primary": "https://arxiv.org/",
+      "second": "https://paperswithcode.com/"
+    },
+    {
+      "id": "iot-robotics",
+      "title": "اینترنت اشیا و رباتیک",
+      "doc": "08-communities/iot-robotics.md",
+      "primary": "https://discourse.ros.org/",
+      "second": "https://hackaday.io/"
+    }
+  ],
+  "four_year_roadmap": {
+    "doc": "07-roadmap/README.md",
+    "sideways": "07-roadmap/sideways.md",
+    "years": 4
+  }
 }
