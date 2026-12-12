@@ -16,7 +16,7 @@
 نمونه کمیته‌بندی یک شاخه ACM: https://www.acm.org/binaries/content/assets/chapters/student-chapter-excellence-awards-submissions-2017/outstanding-chapter-community-service-2017/ain-shams-university-acm-student-chapter-community-service.pdf
 این نمونه تاریخی است، نه ساختار الزامی برای زند.
 
-## لینک‌های کاربر — دریافت ناموفق
+## لینک‌های کاربر: دریافت ناموفق
 - https://bootcraft-workshops.vercel.app/
 - https://shaiinarab.github.io/sace-roadmap-everyday-ai/index.html
 نتیجه دریافت ناموفق به معنی خرابی عمومی سایت نیست. محتوای طرح‌ها از روی نام یا URL استنباط نشده است.

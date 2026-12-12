@@ -121,7 +121,7 @@
 این مدل، یادگیری همتا‌محور را با راهنمایی منظم استاد ترکیب می‌کند. شواهد یادگیری همتا از نشست‌های کوچک با راهبری دانشجویان حمایت می‌کنند؛ راهنماهای پژوهش کارشناسی نیز تعیین انتظار روشن، برنامه ارتباطی و بازبینی منظم را توصیه می‌کنند. این منابع نسخه واحدی برای همه رشته‌ها تجویز نمی‌کنند؛ الگوی بالا باید بعد از پایلوت با داده واقعی اصلاح شود.
 
 - [A meta-analysis on the effect of formal peer learning approaches on course performance in higher education (2023)](https://www.tandfonline.com/doi/full/10.1080/2331186X.2023.2203990)
-- [Council on Undergraduate Research — Mentoring in Undergraduate Research](https://www.cur.org/wp-content/uploads/2023/08/Mentoring_in_UR__CUR.pdf)
+- [Council on Undergraduate Research؛ Mentoring in Undergraduate Research](https://www.cur.org/wp-content/uploads/2023/08/Mentoring_in_UR__CUR.pdf)
 - [Integrating Research into the Undergraduate Curriculum: Scaffolding Research Skills (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8040851/)
 - [Students as ecologists: Strategies for successful mentorship of undergraduate researchers](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.5090)
 - [Ten simple rules for early-career researchers supervising short-term student projects (2025)](https://doi.org/10.1371/journal.pcbi.1013690)

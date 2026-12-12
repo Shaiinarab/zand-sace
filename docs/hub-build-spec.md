@@ -1,4 +1,4 @@
-# SACE — build specification
+# SACE: build specification
 
 > This document supersedes the original v0.2 Next.js implementation notes. The original intent and acceptance criteria are retained where relevant; the active implementation is documented in [architecture-v0.4.md](architecture-v0.4.md).
 
